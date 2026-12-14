@@ -1,0 +1,12 @@
+# Installed packages (recreated by `npm install`)
+node_modules
+
+# Build output (GitHub Actions builds it for you)
+dist
+
+# Logs and editor files
+*.log
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea

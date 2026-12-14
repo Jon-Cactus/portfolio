@@ -1,0 +1,148 @@
+{
+  "_comment": "All of the site's text lives here (projects are in projects.json). Text that changes with the language is written as { \"en\": \"...\", \"ja\": \"...\" }. If \"ja\" is missing or empty, the English is shown. \"jaReviewed\": false means Claude wrote that Japanese and a fluent speaker still needs to check it: change it to true once it has been checked. Search for TODO to find details still to fill in.",
+
+  "meta": {
+    "_comment": "Used for the browser tab, search results and link previews. 'url' must be the address your site is published at (it must match 'base' in vite.config.js). 'image' is a file in public/.",
+    "url": "https://jon-cactus.github.io/portfolio/",
+    "image": "og-image.png",
+    "title": {
+      "en": "Jonathan Spence | Full-stack developer",
+      "ja": "ジョナサン・スペンス | フルスタックエンジニア"
+    },
+    "description": {
+      "en": "Portfolio of Jonathan Spence, full-stack developer. Projects built with Rails, React, TypeScript and Django.",
+      "ja": "フルスタックエンジニア、ジョナサン・スペンスのポートフォリオです。Rails、React、TypeScript、Djangoで開発したプロジェクトを紹介しています。"
+    },
+    "imageAlt": {
+      "en": "Jonathan Spence, full-stack developer",
+      "ja": "ジョナサン・スペンス、フルスタックエンジニア"
+    },
+    "jaReviewed": false
+  },
+
+  "person": {
+    "name": { "en": "Jonathan Spence", "ja": "ジョナサン・スペンス" },
+    "role": { "en": "Full-stack developer", "ja": "フルスタックエンジニア" },
+    "jaReviewed": false
+  },
+
+  "links": {
+    "github": "https://github.com/Jon-Cactus",
+    "linkedin": "https://www.linkedin.com/in/jonny-spence",
+    "email": "jonathantcspence@gmail.com"
+  },
+
+  "hero": {
+    "greeting": { "en": "Hi, I'm", "ja": "はじめまして。" },
+    "projectsButton": { "en": "See my projects", "ja": "プロジェクトを見る" },
+    "contactButton": { "en": "Get in touch", "ja": "お問い合わせ" },
+    "jaReviewed": false
+  },
+
+  "about": {
+    "heading": { "en": "About me", "ja": "自己紹介" },
+    "paragraphs": [
+      {
+        "en": "Experienced tech recruiter making a transition into software development to solve problems with my own two hands.",
+        "ja": "経験豊富なITリクルーターとして働いてきましたが、自分の手で課題を解決したいという思いから、ソフトウェア開発への転身を進めています。"
+      }
+    ],
+    "jaReviewed": false
+  },
+
+  "projects": {
+    "heading": { "en": "Projects", "ja": "プロジェクト" },
+    "jaReviewed": false
+  },
+
+  "skills": {
+    "heading": { "en": "Skills", "ja": "スキル" },
+    "groups": [
+      {
+        "name": { "en": "Languages", "ja": "言語" },
+        "items": ["HTML", "CSS", "JavaScript", "TypeScript", "Ruby", "Python", "SQL", "C"]
+      },
+      {
+        "name": { "en": "Frameworks", "ja": "フレームワーク" },
+        "items": ["Rails", "React", "Django", "Bootstrap"]
+      },
+      {
+        "name": { "en": "Tools", "ja": "ツール" },
+        "items": ["PostgreSQL", "Git", "GitHub", "Docker", "Vercel", "Heroku", "AWS"]
+      }
+    ],
+    "jaReviewed": false
+  },
+
+  "experience": {
+    "heading": { "en": "Experience", "ja": "経歴" },
+    "entries": [
+      {
+        "title": { "en": "Coding bootcamp", "ja": "プログラミングブートキャンプ" },
+        "organisation": "TODO: bootcamp name",
+        "dates": "Oct 2026 - Dec 2026",
+        "description": {
+          "en": "TODO: one sentence on what the course covered (optional: delete this description if you don't want one)",
+          "ja": "TODO: translate the English above"
+        }
+      },
+      {
+        "title": { "en": "Tech recruiter", "ja": "ITリクルーター" },
+        "organisation": "TODO: employer name (copy this whole entry for each employer)",
+        "dates": "TODO: start – end dates",
+        "description": {
+          "en": "TODO: the kinds of roles you recruited for, and who you recruited for",
+          "ja": "TODO: translate the English above"
+        }
+      }
+    ],
+    "carriesOver": {
+      "heading": { "en": "What carries over to development", "ja": "開発に活かせる経験" },
+      "items": [
+        { "en": "Requirement gathering", "ja": "要件定義" },
+        { "en": "What teams ask for isn't always what they need", "ja": "チームが求めるものが、本当に必要なものとは限らない" }
+      ]
+    },
+    "jaReviewed": false
+  },
+
+  "contact": {
+    "heading": { "en": "Contact", "ja": "連絡先" },
+    "text": {
+      "en": "Want to talk about a role or one of my projects? Send me an email, or find me on GitHub and LinkedIn.",
+      "ja": "求人やプロジェクトについてのご連絡は、メールでお気軽にどうぞ。GitHubとLinkedInもぜひご覧ください。"
+    },
+    "jaReviewed": false
+  },
+
+  "ui": {
+    "_comment": "Small pieces of text used around the page: menus, buttons and labels for screen readers.",
+    "skipLink": { "en": "Skip to main content", "ja": "本文へスキップ" },
+    "navLabel": { "en": "Main", "ja": "メイン" },
+    "nav": {
+      "about": { "en": "About", "ja": "自己紹介" },
+      "projects": { "en": "Projects", "ja": "プロジェクト" },
+      "skills": { "en": "Skills", "ja": "スキル" },
+      "experience": { "en": "Experience", "ja": "経歴" },
+      "contact": { "en": "Contact", "ja": "お問い合わせ" }
+    },
+    "menuToggle": { "en": "Menu", "ja": "メニュー" },
+    "languageLabel": { "en": "Language", "ja": "言語" },
+    "themeToLight": { "en": "Switch to light mode", "ja": "ライトモードに切り替え" },
+    "themeToDark": { "en": "Switch to dark mode", "ja": "ダークモードに切り替え" },
+    "newTab": { "en": "(opens in a new tab)", "ja": "（新しいタブで開きます）" },
+    "projectDetails": { "en": "What I did", "ja": "担当した内容" },
+    "builtWith": { "en": "Built with", "ja": "使用技術" },
+    "projectLinks": {
+      "live": { "en": "Live site", "ja": "公開サイト" },
+      "video": { "en": "Video demo", "ja": "デモ動画" },
+      "code": { "en": "Code", "ja": "コード" }
+    },
+    "backToTop": { "en": "Back to top", "ja": "ページの先頭へ" },
+    "footerNote": {
+      "en": "Built with React, Vite and Bootstrap.",
+      "ja": "React、Vite、Bootstrapで制作しました。"
+    },
+    "jaReviewed": false
+  }
+}

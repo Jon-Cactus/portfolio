@@ -1,0 +1,101 @@
+[
+  {
+    "title": "HanashiAI",
+    "image": "projects/hanashiai.svg",
+    "imageAlt": {
+      "en": "TODO: describe your screenshot (this is a placeholder image for now)",
+      "ja": "TODO: translate the English"
+    },
+    "summary": {
+      "en": "Co-built a full-stack app for travellers learning Japanese. Users practise with an AI shop clerk before visiting a real place they found on a map, record the real conversation, then study what they learned on spaced-repetition flashcards.",
+      "ja": "日本語を学ぶ旅行者向けのフルスタックアプリをチームで開発しました。ユーザーは地図で見つけた実在のお店を訪れる前にAIの店員と会話を練習し、実際の会話を録音して、学んだ内容を間隔反復のフラッシュカードで復習できます。"
+    },
+    "highlights": [
+      {
+        "en": "Built the AI review pipeline. Recordings are transcribed, then an LLM returns structured feedback, a reconstructed conversation and which practised phrases were used, and each part streams to the page live.",
+        "ja": "AIレビューのパイプラインを構築しました。録音を文字起こしした後、LLMが構造化されたフィードバック、再構成した会話、練習したフレーズのうち実際に使われたものを返し、それぞれの結果がリアルタイムでページに表示されます。"
+      },
+      {
+        "en": "Moved all AI work into background jobs that never run twice and update the page live. Was the team's top committer, and merged most pull requests.",
+        "ja": "AI処理をすべてバックグラウンドジョブに移し、二重に実行されることなく、ページをリアルタイムで更新する仕組みにしました。チームで最も多くコミットし、プルリクエストの大半をマージしました。"
+      },
+      {
+        "en": "Designed the AI generation of starter phrases. The first visit to a place triggers one background job that writes about 10 phrases covering a full ordering conversation. It saves them only if every stage of the conversation is covered, and the AI shop clerk then steers the practice chat towards the phrases the user picked.",
+        "ja": "スターターフレーズのAI生成を設計しました。ある場所を初めて開くと、バックグラウンドジョブが1回だけ実行され、注文の会話全体をカバーする約10個のフレーズを作成します。会話のすべての段階がカバーされている場合にのみ保存し、AIの店員は練習チャットの中で、ユーザーが選んだフレーズを使う方向へ会話を導きます。"
+      }
+    ],
+    "tech": ["Rails", "PostgreSQL", "Hotwire (Turbo + Stimulus)", "ruby_llm", "Gemini TTS", "Google Maps API", "Solid Queue / Solid Cable", "Bootstrap"],
+    "links": {
+      "live": "",
+      "video": "",
+      "code": "https://github.com/Jon-Cactus/hanashiAI"
+    },
+    "jaReviewed": false
+  },
+  {
+    "title": "Ultimate Tic-Tac-Toe",
+    "image": "projects/ultimate-tic-tac-toe.svg",
+    "imageAlt": {
+      "en": "TODO: describe your screenshot (this is a placeholder image for now)",
+      "ja": "TODO: translate the English"
+    },
+    "summary": {
+      "en": "Built and deployed a full-stack multiplayer strategy game with two modes: pass-and-play on one device, and online play over WebSockets where players join a room with a 6-character code.",
+      "ja": "2つのモードを持つフルスタックのマルチプレイヤー戦略ゲームを開発・デプロイしました。1台の端末を交代で使って遊ぶモードと、6文字のコードでルームに参加し、WebSocket経由で対戦するオンラインモードがあります。"
+    },
+    "highlights": [
+      {
+        "en": "Wrote the game rules as one pure, framework-free TypeScript engine that both the React client and the Node server import, so the client and server always agree on which moves are legal.",
+        "ja": "ゲームのルールを、フレームワークに依存しない純粋なTypeScriptのエンジン1つにまとめました。ReactのクライアントとNodeのサーバーが同じエンジンをインポートするため、どの手が有効かについて、クライアントとサーバーの判断が常に一致します。"
+      },
+      {
+        "en": "Made the server the single source of truth: it checks every move before broadcasting it, so a modified client can't make illegal moves. Also added a two-player \"undo by agreement\" handshake.",
+        "ja": "サーバーを唯一の信頼できる情報源にしました。すべての手をブロードキャストする前にサーバーで検証するため、改造されたクライアントでも不正な手は打てません。また、2人の合意によって手を取り消せる仕組みも追加しました。"
+      },
+      {
+        "en": "Modeled game state as an immutable history of snapshots, which made move history, undo and React re-renders simple. Winners and turn order are calculated from the board rather than stored, so they can't fall out of sync.",
+        "ja": "ゲームの状態をイミュータブルなスナップショットの履歴としてモデル化し、手の履歴、取り消し、Reactの再レンダリングをシンプルにしました。勝者と手番は保存せずに盤面から計算するため、状態がずれることはありません。"
+      }
+    ],
+    "tech": ["TypeScript", "React 19", "Node.js", "Express 5", "Socket.IO", "Vite", "Vitest", "Heroku", "Docker"],
+    "links": {
+      "live": "",
+      "video": "https://www.youtube.com/watch?v=Ep1-CQzg570&t=4s",
+      "code": "https://github.com/Jon-Cactus/ultimate-tic-tac-toe"
+    },
+    "jaReviewed": false
+  },
+  {
+    "title": "CactuSocial",
+    "image": "projects/cactusocial.svg",
+    "imageAlt": {
+      "en": "TODO: describe your screenshot (this is a placeholder image for now)",
+      "ja": "TODO: translate the English"
+    },
+    "summary": {
+      "en": "Built a Twitter-style social network in Django. Users can post, follow each other, like posts and comments, and reply in threaded conversations. The global, following and profile feeds are paginated on the server.",
+      "ja": "DjangoでTwitter風のSNSを開発しました。ユーザーは投稿、フォロー、投稿やコメントへのいいね、スレッド形式での返信ができます。全体・フォロー中・プロフィールの各フィードは、サーバー側でページネーションしています。"
+    },
+    "highlights": [
+      {
+        "en": "Designed the relational data model with the Django ORM, using one-to-one, foreign-key and many-to-many relationships across users, profiles, posts, comments, replies, likes and followers. A Django signal creates each user's profile automatically.",
+        "ja": "Django ORMでリレーショナルなデータモデルを設計しました。ユーザー、プロフィール、投稿、コメント、返信、いいね、フォロワーの間で、一対一・外部キー・多対多のリレーションを使い分けています。各ユーザーのプロフィールは、Djangoのシグナルで自動的に作成されます。"
+      },
+      {
+        "en": "Built JSON API endpoints for likes, follows, comments and in-place post editing. They're protected by login checks, HTTP-method restrictions and CSRF tokens.",
+        "ja": "いいね、フォロー、コメント、投稿のその場での編集のためのJSON APIエンドポイントを作成しました。ログインチェック、HTTPメソッドの制限、CSRFトークンで保護しています。"
+      },
+      {
+        "en": "Wrote the interactive frontend in vanilla JavaScript with the Fetch API and direct DOM manipulation. I skipped frameworks on purpose, to learn the fundamentals React is built on (events, state and re-rendering) before moving to React.",
+        "ja": "インタラクティブなフロントエンドは、Fetch APIとDOMの直接操作を使い、素のJavaScriptで書きました。Reactに移る前に、Reactの土台となる基本（イベント、状態、再レンダリング）を学ぶため、あえてフレームワークを使いませんでした。"
+      }
+    ],
+    "tech": ["Python", "Django", "PostgreSQL", "JavaScript (ES6+)", "HTML/CSS", "Bootstrap", "Docker", "Heroku"],
+    "links": {
+      "live": "",
+      "video": "",
+      "code": "https://github.com/Jon-Cactus/CactuSocial"
+    },
+    "jaReviewed": false
+  }
+]

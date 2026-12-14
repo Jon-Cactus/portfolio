@@ -1,0 +1,84 @@
+/* =====================================================================
+   THEME COLOURS
+   Change the site's colours here. Every colour the site uses is defined
+   in this file, once for dark mode and once for light mode.
+
+   Readability (WCAG AA): normal text needs a contrast of at least 4.5:1
+   with the colour behind it. Large text, icons, borders and focus
+   outlines need 3:1. The ratios in the comments below have been checked.
+   If you change a colour, re-check it with a contrast checker such as
+   https://webaim.org/resources/contrastchecker/
+   ===================================================================== */
+
+/* ---------- Dark mode (the default) ---------- */
+[data-bs-theme="dark"] {
+  --site-bg: #0c1a2e;             /* page background */
+  --site-surface: #11243d;        /* cards */
+  --site-border: #23405f;         /* lines and card edges */
+
+  --site-text: #dbe5f0;           /* body text: 13.7:1 on the background */
+  --site-text-muted: #9fb2c8;     /* secondary text: 8.0:1 */
+  --site-heading: #f5f9fc;        /* headings: 16.5:1 */
+
+  --site-primary: #0891b2;        /* borders and decoration: 4.7:1 */
+  --site-accent: #06b6d4;         /* links and highlights: 7.2:1 (6.4:1 on cards) */
+  --site-accent-hover: #67e8f9;   /* links when hovered: 12.0:1 */
+
+  --site-button-bg: #06b6d4;      /* filled buttons */
+  --site-button-text: #0c1a2e;    /* text on filled buttons: 7.2:1 */
+  --site-button-hover-bg: #22d3ee;
+
+  --site-tag-bg: #0f2f47;         /* skill and tech tags */
+  --site-tag-text: #a5f3fc;       /* tag text: 11.1:1 on the tag */
+  --site-tag-border: #155e75;
+
+  --site-focus: #67e8f9;          /* keyboard focus outline: 12.0:1 */
+  --site-shadow: rgb(0 0 0 / 0.35);
+  --site-glow: color-mix(in srgb, var(--site-primary) 22%, transparent); /* soft light behind the hero */
+  --site-nav-bg: color-mix(in srgb, var(--site-bg) 88%, transparent);   /* see-through navbar */
+
+  color-scheme: dark;
+}
+
+/* ---------- Light mode ---------- */
+[data-bs-theme="light"] {
+  --site-bg: #f4f8fb;
+  --site-surface: #ffffff;
+  --site-border: #d3dee9;
+
+  --site-text: #1d2d42;           /* 13.1:1 on the background */
+  --site-text-muted: #4a5c72;     /* 6.4:1 */
+  --site-heading: #0c1a2e;        /* 16.4:1 */
+
+  /* Your cyans are too light to read on white (2.4:1 and 3.7:1),
+     so light mode uses darker shades of the same colour. */
+  --site-primary: #0e7490;        /* 5.0:1 */
+  --site-accent: #0e7490;         /* links: 5.0:1 (5.4:1 on white cards) */
+  --site-accent-hover: #155e75;   /* 6.8:1 */
+
+  --site-button-bg: #0e7490;
+  --site-button-text: #ffffff;    /* 5.4:1 */
+  --site-button-hover-bg: #155e75;
+
+  --site-tag-bg: #e2f4f8;
+  --site-tag-text: #155e75;       /* 6.4:1 on the tag */
+  --site-tag-border: #b3dfea;
+
+  --site-focus: #0e7490;          /* 5.0:1 */
+  --site-shadow: rgb(12 26 46 / 0.12);
+  --site-glow: color-mix(in srgb, var(--site-primary) 6%, transparent); /* kept faint: any stronger and the cyan hero text drops below 4.5:1 */
+  --site-nav-bg: color-mix(in srgb, var(--site-bg) 88%, transparent);
+
+  color-scheme: light;
+}
+
+/* ---------- Pass the colours on to Bootstrap ----------
+   You shouldn't need to edit anything below this line. */
+[data-bs-theme] {
+  --bs-body-bg: var(--site-bg);
+  --bs-body-color: var(--site-text);
+  --bs-emphasis-color: var(--site-heading);
+  --bs-heading-color: var(--site-heading);
+  --bs-secondary-color: var(--site-text-muted);
+  --bs-border-color: var(--site-border);
+}
