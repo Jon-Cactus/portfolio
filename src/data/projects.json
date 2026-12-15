@@ -24,7 +24,7 @@
         "ja": "スターターフレーズのAI生成を設計しました。ある場所を初めて開くと、バックグラウンドジョブが1回だけ実行され、注文の会話全体をカバーする約10個のフレーズを作成します。会話のすべての段階がカバーされている場合にのみ保存し、AIの店員は練習チャットの中で、ユーザーが選んだフレーズを使う方向へ会話を導きます。"
       }
     ],
-    "tech": ["Rails", "PostgreSQL", "Hotwire (Turbo + Stimulus)", "ruby_llm", "Gemini TTS", "Google Maps API", "Solid Queue / Solid Cable", "Bootstrap"],
+    "tech": ["Claude", "Ruby", "Rails", "PostgreSQL", "Hotwire (Turbo + Stimulus)", "ruby_llm", "Gemini TTS", "Google Maps API", "Solid Queue / Solid Cable", "Bootstrap"],
     "links": {
       "live": "https://www.hanashiai.site",
       "video": "",
