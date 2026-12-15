@@ -59,7 +59,7 @@
     ],
     "tech": ["TypeScript", "React 19", "Node.js", "Express 5", "Socket.IO", "Vite", "Vitest", "Heroku", "Docker"],
     "links": {
-      "live": "http://uttt.online",
+      "live": "https://www.uttt.online",
       "video": "https://www.youtube.com/watch?v=Ep1-CQzg570&t=4s",
       "code": "https://github.com/Jon-Cactus/ultimate-tic-tac-toe"
     },
