@@ -1,10 +1,10 @@
 [
   {
     "title": "HanashiAI",
-    "image": "projects/hanashiai.svg",
+    "image": "projects/hanashiai.png",
     "imageAlt": {
-      "en": "TODO: describe your screenshot (this is a placeholder image for now)",
-      "ja": "TODO: translate the English"
+      "en": "Application mission select page",
+      "ja": "アプリのミッション選択ページ"
     },
     "summary": {
       "en": "Co-built a full-stack app for travellers learning Japanese. Users practise with an AI shop clerk before visiting a real place they found on a map, record the real conversation, then study what they learned on spaced-repetition flashcards.",
@@ -26,7 +26,7 @@
     ],
     "tech": ["Rails", "PostgreSQL", "Hotwire (Turbo + Stimulus)", "ruby_llm", "Gemini TTS", "Google Maps API", "Solid Queue / Solid Cable", "Bootstrap"],
     "links": {
-      "live": "",
+      "live": "hanashiai.site",
       "video": "",
       "code": "https://github.com/Jon-Cactus/hanashiAI"
     },
@@ -34,10 +34,10 @@
   },
   {
     "title": "Ultimate Tic-Tac-Toe",
-    "image": "projects/ultimate-tic-tac-toe.svg",
+    "image": "projects/utttonline.jpg",
     "imageAlt": {
-      "en": "TODO: describe your screenshot (this is a placeholder image for now)",
-      "ja": "TODO: translate the English"
+      "en": "Mid-game board",
+      "ja": "ゲーム中のボード"
     },
     "summary": {
       "en": "Built and deployed a full-stack multiplayer strategy game with two modes: pass-and-play on one device, and online play over WebSockets where players join a room with a 6-character code.",
@@ -59,7 +59,7 @@
     ],
     "tech": ["TypeScript", "React 19", "Node.js", "Express 5", "Socket.IO", "Vite", "Vitest", "Heroku", "Docker"],
     "links": {
-      "live": "",
+      "live": "uttt.online",
       "video": "https://www.youtube.com/watch?v=Ep1-CQzg570&t=4s",
       "code": "https://github.com/Jon-Cactus/ultimate-tic-tac-toe"
     },
@@ -67,10 +67,10 @@
   },
   {
     "title": "CactuSocial",
-    "image": "projects/cactusocial.svg",
+    "image": "projects/cactusocial.png",
     "imageAlt": {
-      "en": "TODO: describe your screenshot (this is a placeholder image for now)",
-      "ja": "TODO: translate the English"
+      "en": "Application home screen",
+      "ja": "アプリのホーム画面"
     },
     "summary": {
       "en": "Built a Twitter-style social network in Django. Users can post, follow each other, like posts and comments, and reply in threaded conversations. The global, following and profile feeds are paginated on the server.",
@@ -92,7 +92,7 @@
     ],
     "tech": ["Python", "Django", "PostgreSQL", "JavaScript (ES6+)", "HTML/CSS", "Bootstrap", "Docker", "Heroku"],
     "links": {
-      "live": "",
+      "live": "cactusocial.online",
       "video": "",
       "code": "https://github.com/Jon-Cactus/CactuSocial"
     },

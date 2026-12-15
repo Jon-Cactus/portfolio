@@ -104,7 +104,7 @@ A form needs a server to send its messages, and this site deliberately has none,
 
 ## Deploy to GitHub Pages
 
-The workflow in `.github/workflows/deploy.yml` does the work: on every push to `main`, GitHub runs `npm run build` and publishes the `dist/` folder.
+The workflow in `.github/workflows/deploy.yml` does the work: on every push to `master`, GitHub runs `npm run build` and publishes the `dist/` folder.
 
 1. **The repository must be public** to use GitHub Pages on a free account.
 2. **Set `base` in `vite.config.js`** to match the repository's name:
@@ -115,7 +115,7 @@ The workflow in `.github/workflows/deploy.yml` does the work: on every push to `
 
    > **A blank page after deploying almost always means `base` is wrong.** The page loads, but its JavaScript and CSS are requested from the wrong folder.
 3. **Turn on Pages:** in the repo on GitHub, go to **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**.
-4. **Push to `main`.** Watch progress in the repo's **Actions** tab. When the run turns green, the site is live at the address above. To redeploy without changing anything, open the workflow in the Actions tab and click **Run workflow**.
+4. **Push to `master`.** Watch progress in the repo's **Actions** tab. When the run turns green, the site is live at the address above. To redeploy without changing anything, open the workflow in the Actions tab and click **Run workflow**.
 
 ## Project structure
 

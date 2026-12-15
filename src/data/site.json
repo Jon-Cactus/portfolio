@@ -79,20 +79,29 @@
     "entries": [
       {
         "title": { "en": "Coding bootcamp", "ja": "プログラミングブートキャンプ" },
-        "organisation": "TODO: bootcamp name",
+        "organisation": "Le Wagon Tokyo",
         "dates": "Oct 2026 - Dec 2026",
         "description": {
-          "en": "TODO: one sentence on what the course covered (optional: delete this description if you don't want one)",
-          "ja": "TODO: translate the English above"
+          "en": "9-week full-time intensive coding bootcamp learning HTML, CSS, Bootstrap, JavaScript ES6, SQL, git, GitHub, Heroku and Ruby on Rails",
+          "ja": "9週間のフルタイム集中型プログラミングブートキャンプにて、HTML、CSS、Bootstrap、JavaScript(ES6)、SQL、Git、GitHub、Heroku、Ruby on Railsを習得"
         }
       },
       {
-        "title": { "en": "Tech recruiter", "ja": "ITリクルーター" },
-        "organisation": "TODO: employer name (copy this whole entry for each employer)",
-        "dates": "TODO: start – end dates",
+        "title": { "en": "360 IT recruitment consultant", "ja": "360ITリクルートメントコンサルタント" },
+        "organisation": "Persol Career, BRS",
+        "dates": "09/2025 – 12/2026",
         "description": {
-          "en": "TODO: the kinds of roles you recruited for, and who you recruited for",
-          "ja": "TODO: translate the English above"
+          "en": "Recruited software engineers for domestic startups and large international companies",
+          "ja": "国内スタートアップ企業および大手グローバル企業におけるソフトウェアエンジニアの採用支援を担当"
+        }
+      },
+      {
+        "title": { "en": "360 IT Recruiter", "ja": "360ITリクルーター" },
+        "organisation": "Unlock Design",
+        "dates": "04/2023 – 08/2025",
+        "description": {
+          "en": "Recruited software engineers and management for domestic startups",
+          "ja": "国内スタートアップ企業におけるソフトウェアエンジニアおよび管理職の採用支援を担当"
         }
       }
     ],
