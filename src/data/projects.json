@@ -26,7 +26,7 @@
     ],
     "tech": ["Rails", "PostgreSQL", "Hotwire (Turbo + Stimulus)", "ruby_llm", "Gemini TTS", "Google Maps API", "Solid Queue / Solid Cable", "Bootstrap"],
     "links": {
-      "live": "hanashiai.site",
+      "live": "https://www.hanashiai.site",
       "video": "",
       "code": "https://github.com/Jon-Cactus/hanashiAI"
     },
@@ -59,7 +59,7 @@
     ],
     "tech": ["TypeScript", "React 19", "Node.js", "Express 5", "Socket.IO", "Vite", "Vitest", "Heroku", "Docker"],
     "links": {
-      "live": "uttt.online",
+      "live": "http://uttt.online",
       "video": "https://www.youtube.com/watch?v=Ep1-CQzg570&t=4s",
       "code": "https://github.com/Jon-Cactus/ultimate-tic-tac-toe"
     },
@@ -92,7 +92,7 @@
     ],
     "tech": ["Python", "Django", "PostgreSQL", "JavaScript (ES6+)", "HTML/CSS", "Bootstrap", "Docker", "Heroku"],
     "links": {
-      "live": "cactusocial.online",
+      "live": "https://www.cactusocial.online",
       "video": "",
       "code": "https://github.com/Jon-Cactus/CactuSocial"
     },
