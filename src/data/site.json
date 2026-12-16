@@ -35,7 +35,7 @@
   "hero": {
     "greeting": { "en": "Hi, I'm", "ja": "はじめまして。" },
     "projectsButton": { "en": "See my projects", "ja": "プロジェクトを見る" },
-    "contactButton": { "en": "Get in touch", "ja": "お問い合わせ" },
+    "contactButton": { "en": "Get in touch", "ja": "連絡先" },
     "jaReviewed": false
   },
 
@@ -133,7 +133,7 @@
       "projects": { "en": "Projects", "ja": "プロジェクト" },
       "skills": { "en": "Skills", "ja": "スキル" },
       "experience": { "en": "Experience", "ja": "経歴" },
-      "contact": { "en": "Contact", "ja": "お問い合わせ" }
+      "contact": { "en": "Contact", "ja": "連絡先" }
     },
     "menuToggle": { "en": "Menu", "ja": "メニュー" },
     "languageLabel": { "en": "Language", "ja": "言語" },
