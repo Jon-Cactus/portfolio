@@ -233,6 +233,13 @@ html:lang(ja) .hero-name {
   font-weight: 600;
 }
 
+/* ---------- About ---------- */
+
+/* The smaller text under the main About paragraph ("details" in site.json) */
+.about-detail {
+  color: var(--site-text-muted);
+}
+
 /* ---------- Tags (skills and project tech) ---------- */
 
 .tag-list {
