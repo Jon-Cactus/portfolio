@@ -43,8 +43,18 @@
     "heading": { "en": "About me", "ja": "自己紹介" },
     "paragraphs": [
       {
-        "en": "Experienced tech recruiter making a transition into software development to solve problems with my own two hands.",
-        "ja": "経験豊富なITリクルーターとして働いてきましたが、自分の手で課題を解決したいという思いから、ソフトウェア開発への転身を進めています。"
+        "en": "Experienced tech recruiter making a transition into software development to solve problems with my own hands.",
+        "ja": "ITリクルーターとして働いてきましたが、自分の手で課題を解決したいという思いから、ソフトウェア開発への転身を進めています。"
+      }
+    ],
+    "details": [
+      {
+        "en": "A year after working as an IT recruiter, I began studying programming in order to connect with my candidates on a deeper level. Not long after beginning my study, I discovered the beauty of code and became committed to transitioning my career.",
+        "ja": "ITリクルーターとして働き始めて1年が経った頃、候補者の方々とより深く向き合いたいという思いから、プログラミングの勉強を始めました。学び始めて間もなくコードの美しさに魅了され、エンジニアへのキャリアチェンジを決意しました。"
+      },
+      {
+        "en": "I have completed Harvard's CS50x and CS50Web courses in order to grasp the fundamentals and low-level concepts of programming, and additionally have graduate from Le Wagon Tokyo to prepare myself for working in a team context.",
+        "ja": "プログラミングの基礎と低レイヤーの概念を身につけるため、ハーバード大学のオンライン講座「CS50x」と「CS50 Web」を修了しました。さらに、チームで開発する力を養うため、Le Wagon Tokyoのプログラミングブートキャンプを卒業しました。"
       }
     ],
     "jaReviewed": false

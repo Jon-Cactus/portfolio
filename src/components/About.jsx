@@ -11,6 +11,11 @@ export default function About({ t }) {
               {t(paragraph)}
             </p>
           ))}
+          {site.about.details.map((detail, index) => (
+            <p key={index} className="about-detail">
+              {t(detail)}
+            </p>
+          ))}
         </div>
       </div>
     </Section>
